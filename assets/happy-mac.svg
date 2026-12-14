@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 480 108" width="480" height="108" role="img">
+  <title>Mahil’s homepage</title>
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      #eyes { transform-origin: 0 34px; animation: blink 5.8s infinite }
+      @keyframes blink { 0%,35%,38%,100% {transform:scaleY(1)} 36%,37% {transform:scaleY(.24)} }
+      .twinkle { animation: shine 3.5s ease-in-out infinite alternate }
+      .later { animation-delay: -2.5s }
+      @keyframes shine { 0%,100% {opacity:1} 50% {opacity:.35} }
+    }
+  </style>
+  <defs>
+    <linearGradient id="chrome" gradientUnits="userSpaceOnUse" x1="0" x2="0" y1="-39" y2="10">
+      <stop stop-color="#1517b7"/><stop offset=".3" stop-color="#609aff"/>
+      <stop offset=".49" stop-color="#efffff"/><stop offset=".51" stop-color="#1533cb"/>
+      <stop offset=".8" stop-color="#6923c8"/><stop offset="1" stop-color="#ff83ee"/>
+    </linearGradient>
+    <text id="name" font-family="Georgia, Times New Roman, serif" font-size="54" font-weight="900" textLength="378" lengthAdjust="spacingAndGlyphs">mahil’s homepage</text>
+    <g id="star">
+      <path d="M0 -10 1.5 -1.5 10 0 1.5 1.5 0 10 -1.5 1.5 -10 0 -1.5 -1.5Z" fill="#ffbc16"/>
+      <path d="M0 -6 1 -1 6 0 1 1 0 6 -1 1 -6 0 -1 -1Z" fill="#fffcc1"/>
+    </g>
+  </defs>
+  <g transform="translate(2 10)" shape-rendering="crispEdges" fill="#292337">
+    <path d="M12 78h64v10H12zM8 4h70v78H8zM6 6h74v74H6z"/>
+    <path fill="#b9b3a7" d="M16 80h56v6H16zM74 6h4v72h-4zM10 78h66v2H10z"/>
+    <path fill="#e6ddc5" d="M8 6h66v72H8z"/>
+    <path fill="#fffae4" d="M10 6h62v2H10zM8 8h2v68H8z"/>
+    <path fill="#b9b3a7" d="M14 12h54v44H14z"/>
+    <path d="M16 14h50v40H16z"/>
+    <path fill="#7aaaff" d="M18 16h46v36H18z"/>
+    <path fill="#a5dbff" d="M20 18h42v32H20z"/>
+    <path stroke="#91cefd" stroke-width="2" d="M20 21h42M20 25h42M20 29h42M20 33h42M20 37h42M20 41h42M20 45h42M20 49h42"/>
+    <path id="eyes" d="M30 26h4v8h-4zM48 26h4v8h-4z"/>
+    <path d="M40 30h2v8h-4v-2h2zM32 40h4v2h-4zM36 42h12v2H36zM48 40h4v2h-4zM40 64h26v4h-6v-2H40z"/>
+    <path stroke="#68c340" stroke-width="2" d="M16 61h10"/><path stroke="#ffda4e" stroke-width="2" d="M16 63h10"/>
+    <path stroke="#fe8f1d" stroke-width="2" d="M16 65h10"/><path stroke="#f14f4a" stroke-width="2" d="M16 67h10"/>
+    <path stroke="#ac6be3" stroke-width="2" d="M16 69h10"/><path stroke="#49afe8" stroke-width="2" d="M16 71h10"/>
+    <path fill="#51c55c" d="M32 72h4v2h-4z"/>
+  </g>
+  <g transform="matrix(1 -.043 -.18 1 85 69)" stroke-linejoin="round" stroke-width="3" stroke="#131578" fill="#131578">
+    <use xlink:href="#name" x="5" y="5"/><use xlink:href="#name" x="3" y="3"/><use xlink:href="#name" x="1" y="1"/>
+    <use xlink:href="#name" fill="url(#chrome)" stroke="#9ddfff" paint-order="stroke" stroke-width="1.6"/>
+  </g>
+  <g class="twinkle">
+    <use xlink:href="#star" transform="translate(91 22) scale(.75)"/><use xlink:href="#star" x="173" y="34"/>
+    <use xlink:href="#star" transform="translate(245 81) scale(.5)"/><use xlink:href="#star" x="415" y="65"/>
+  </g>
+  <g class="twinkle later">
+    <use xlink:href="#star" transform="translate(311 15) scale(.65)"/><use xlink:href="#star" transform="translate(466 21) scale(.5)"/>
+    <use xlink:href="#star" transform="translate(131 88) scale(.65)"/>
+  </g>
+</svg>
