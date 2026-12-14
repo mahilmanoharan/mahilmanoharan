@@ -10,10 +10,10 @@
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg">
-    <img src="assets/stats-light.svg" width="680" alt="222 public commits, 10 pull requests, 7 merged PRs">
+    <img src="assets/stats-light.svg" width="680" alt="226 public commits, 10 pull requests, 7 merged PRs">
   </picture>
 </p>
 
 <!-- organizations:start -->
-<p align="center">Contributed to &nbsp; <a href="https://github.com/search?type=pullrequests&amp;q=is%3Apr%20is%3Amerged%20is%3Apublic%20author%3Amahilmanoharan%20org%3Apearlhacks"><img src="https://avatars.githubusercontent.com/u/42589582?s=64" width="22" height="22" align="absmiddle" alt="">&nbsp;Pearl Hacks</a> </p>
+<p align="center">Contributed to &emsp; <a href="https://github.com/DTH-iOS"><img src="https://avatars.githubusercontent.com/u/333459540?s=64" width="22" height="22" align="absmiddle" alt="">&nbsp;The&nbsp;Daily&nbsp;Tar&nbsp;Heel</a> &emsp;&emsp; <a href="https://github.com/search?type=pullrequests&amp;q=is%3Apr%20is%3Amerged%20is%3Apublic%20author%3Amahilmanoharan%20org%3Apearlhacks"><img src="https://avatars.githubusercontent.com/u/42589582?s=64" width="22" height="22" align="absmiddle" alt="">&nbsp;Pearl&nbsp;Hacks</a> &emsp;&emsp; <a href="https://github.com/Scalpel-App-Team-Carolina"><img src="https://avatars.githubusercontent.com/u/344478180?s=64" width="22" height="22" align="absmiddle" alt="">&nbsp;Scalpel</a> </p>
 <!-- organizations:end -->

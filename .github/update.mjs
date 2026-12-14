@@ -26,7 +26,12 @@ const pulls = await search('issues', 'is:pr');
 const merged = await search('issues', 'is:pr is:merged', 1, 100);
 if (merged.total_count > 1000) throw new Error('Split PR search by date before refreshing more than 1,000 results.');
 
-const owners = new Set();
+// These contributions are public on the profile by choice, independent of PR search.
+const featured = new Map([
+  ['dth-ios', 'The Daily Tar Heel'],
+  ['scalpel-app-team-carolina', 'Scalpel']
+]);
+const owners = new Set(featured.keys());
 for (let page = 1; page === 1 || (page - 1) * 100 < merged.total_count; page++) {
   const batch = page === 1 ? merged : await search('issues', 'is:pr is:merged', page, 100);
   if (batch.items.length !== Math.min(100, merged.total_count - 100 * (page - 1))) throw new Error('PR results changed during refresh');
@@ -42,9 +47,12 @@ for (const owner of [...owners].sort()) {
   const account = await github('users/' + owner);
   if (account.type !== 'Organization') continue;
   if (!Number.isSafeInteger(account.id)) throw new Error('Missing organization ID');
-  const label = owner === 'pearlhacks' ? 'Pearl Hacks' : '@' + owner;
+  const label = featured.get(owner) ?? (owner === 'pearlhacks' ? 'Pearl Hacks' : '@' + owner);
   const query = encodeURIComponent(`is:pr is:merged is:public author:${author} org:${owner}`);
-  links.push(`<a href="https://github.com/search?type=pullrequests&amp;q=${query}"><img src="https://avatars.githubusercontent.com/u/${account.id}?s=64" width="22" height="22" align="absmiddle" alt="">&nbsp;${label}</a>`);
+  const href = featured.has(owner)
+    ? `https://github.com/${account.login}`
+    : `https://github.com/search?type=pullrequests&amp;q=${query}`;
+  links.push(`<a href="${href}"><img src="https://avatars.githubusercontent.com/u/${account.id}?s=64" width="22" height="22" align="absmiddle" alt="">&nbsp;${label.replaceAll(' ', '&nbsp;')}</a>`);
 }
 
 const metrics = [
@@ -56,7 +64,7 @@ const label = metrics.map(([title, n]) => n + ' ' + title.toLowerCase().replace(
 const readme = readFileSync('README.md', 'utf8');
 const marker = /<!-- organizations:start -->[\s\S]*?<!-- organizations:end -->/;
 if (!marker.test(readme)) throw new Error('Missing organization markers in README.md');
-const row = links.length ? `<p align="center">Contributed to &nbsp; ${links.join(' &nbsp; ')} </p>\n` : '';
+const row = links.length ? `<p align="center">Contributed to &emsp; ${links.join(' &emsp;&emsp; ')} </p>\n` : '';
 const updated = readme.replace(marker, `<!-- organizations:start -->\n${row}<!-- organizations:end -->`)
   .replace(/(src="assets\/stats-light\.svg"[^>]* alt=")[^"]*"/, `$1${label}"`);
 
