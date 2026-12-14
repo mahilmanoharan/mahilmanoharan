@@ -13,7 +13,7 @@
     <linearGradient id="chrome" gradientUnits="userSpaceOnUse" x1="0" x2="0" y1="-39" y2="10">
       <stop stop-color="#1517b7"/><stop offset=".3" stop-color="#609aff"/>
       <stop offset=".49" stop-color="#efffff"/><stop offset=".51" stop-color="#1533cb"/>
-      <stop offset=".8" stop-color="#6923c8"/>
+      <stop offset=".8" stop-color="#4930ca"/><stop offset="1" stop-color="#4930ca"/>
     </linearGradient>
     <!-- Single wordmark outline keeps the chrome independent of local fonts. -->
     <path id="name" d="

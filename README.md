@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://mahilmanoharan.com/"><img src="assets/happy-mac.svg" width="430" alt="Mahil’s homepage"></a>
+  <a href="https://mahilmanoharan.com/"><img src="assets/happy-mac-chrome.svg" width="430" alt="Mahil’s homepage"></a>
 </p>
 
 <p align="center">
