@@ -10,7 +10,7 @@
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg">
-    <img src="assets/stats-light.svg" width="680" alt="285 public commits, 11 pull requests, 8 merged PRs">
+    <img src="assets/stats-light.svg" width="680" alt="293 public commits, 19 pull requests, 16 merged PRs">
   </picture>
 </p>
 
